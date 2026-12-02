@@ -2,7 +2,7 @@
   <img src="./assets/hero.jpg" alt="Cosmic Cliffs — NGC 3324 (JWST / NASA)" width="100%" />
 </p>
 
-### Luis · `luisrcks.net`
+### luisrcks.net
 
 Data Engineer in Madrid. Building resilient pipelines, AI systems, and automations that actually ship.
 
